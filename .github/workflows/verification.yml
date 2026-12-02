@@ -1,0 +1,17 @@
+name: Vérification du site
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verification:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Contrôles du site (JSON-LD, liens, tracking, adresse, vocabulaire santé, sitemap, cohérence des prix)
+        run: python3 scripts/check-site.py
