@@ -44,6 +44,7 @@ for f in pages:
     if "tracking.js" in s and not re.search(r'tracking\.js\?v=\d{8}', s):
         err(f, "tracking.js chargé sans version ?v=AAAAMMJJ (cache Cloudflare)")
     # 4. Adresse officielle
+    if re.search(r"samedi (?:de )?9 h (?:à|–) 15 h", s, re.I): err(f, "ancien horaire du samedi (9 h – 15 h) : l'horaire officiel est 9 h – 16 h")
     if re.search(r"logbessou", s, re.I): err(f, "adresse obsolète « Logbessou » : l'adresse officielle est Bessengue")
     # 5. Pages santé : vocabulaire
     if re.search(r"careflow|clinique", f, re.I) and re.search(r"\bpatients?\b", s, re.I):
@@ -66,6 +67,8 @@ for fait, fichiers in {
     "1 500 000": ["index.html", "llms.txt", "sprint-marketing-strategique-pme-cameroun.html"],
     "Bessengue": ["happi-el-en-bref.html", "llms.txt", "mentions-legales.html"],
     "CM-DLA-03-2026-A10-00688": ["llms.txt", "happi-el-en-bref.html"],
+    "face Hôtel Lewat, boulevard de la République": ["index.html", "happi-el-en-bref.html", "llms.txt", "mentions-legales.html"],
+    "samedi 9 h – 16 h": ["index.html", "happi-el-en-bref.html", "llms.txt"],
 }.items():
     for f in fichiers:
         if os.path.exists(f) and fait not in norm(open(f, encoding="utf-8").read()):
