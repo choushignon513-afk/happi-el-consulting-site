@@ -45,6 +45,7 @@ for f in pages:
         err(f, "tracking.js chargé sans version ?v=AAAAMMJJ (cache Cloudflare)")
     # 4. Adresse officielle
     if re.search(r"samedi (?:de )?9 h (?:à|–) 15 h", s, re.I): err(f, "ancien horaire du samedi (9 h – 15 h) : l'horaire officiel est 9 h – 16 h")
+    if re.search(r"Flash[^.]{0,80}(50\s?%|60 jours)", s): err(f, "ancienne règle de crédit du Diagnostic Flash (50 % / 60 jours) : la règle est 75 000 FCFA entièrement déduits sous 30 jours")
     if re.search(r"logbessou", s, re.I): err(f, "adresse obsolète « Logbessou » : l'adresse officielle est Bessengue")
     # 5. Pages santé : vocabulaire
     if re.search(r"careflow|clinique", f, re.I) and re.search(r"\bpatients?\b", s, re.I):
