@@ -94,7 +94,7 @@ dialog{border:1px solid #bcb3a2;background:var(--chalk);padding:45px;box-shadow:
 .growth-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}.growth-media:after{pointer-events:none}.review-form .consent{display:flex;text-transform:none;letter-spacing:0;font-size:.82rem;margin-bottom:20px}textarea:focus-visible{outline:3px solid #ae7608;outline-offset:5px}
 .brief textarea{width:100%;min-height:110px;resize:vertical;padding:14px;background:rgba(255,255,255,.04);color:white;border:1px solid rgba(255,255,255,.18);margin-bottom:16px;font:inherit}.brief textarea::placeholder{color:#89968f}.brief .consent{display:flex;gap:11px;align-items:flex-start;margin:4px 0 18px;text-transform:none;letter-spacing:0;font-size:.76rem;line-height:1.55;color:#bac8c0}.brief .consent input{width:auto;min-height:0;margin:4px 0 0;flex:none}.brief-status{min-height:24px;margin:14px 0 0!important;color:var(--lime)!important;font-size:.78rem!important}.brief-status.error{color:#ffc0aa!important}.hp-field{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;overflow:hidden!important}.brief button[disabled]{opacity:.65;cursor:wait}
 .ebook-capture{margin-top:30px;padding-top:26px;border-top:1px solid rgba(255,255,255,.14)}.ebook-capture p{color:#c9d3ce;font-size:.85rem;line-height:1.6;margin:8px 0 16px}.ebook-capture-form{display:flex;flex-wrap:wrap;gap:10px}.ebook-capture-form input{flex:1 1 200px;min-width:160px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.22);color:#fff;padding:12px 14px;font:inherit}.ebook-capture-form .consent{flex-basis:100%;color:#a9b6b0;font-size:.76rem}.ebook-capture-form button{flex-basis:100%}.btn.ghost{background:transparent;border-color:rgba(255,255,255,.35);color:var(--chalk)}.btn.ghost:hover{background:transparent;border-color:var(--lime);color:var(--lime)}
-.cards{grid-template-columns:repeat(2,1fr)}.card{min-height:520px}.card h3{margin-top:35px}.offer-badge{display:inline-flex;align-self:flex-start;margin-top:18px;padding:6px 9px;border:1px solid #b9af9c;color:#745c35;font-size:.66rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}.steps{grid-template-columns:repeat(3,1fr)}.step{padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.09)}@media(max-width:1000px){.cards,.steps{grid-template-columns:1fr 1fr}}@media(max-width:720px){.cards,.steps,.painpoints{grid-template-columns:1fr}}
+.cards{grid-template-columns:repeat(2,1fr)}.card{min-height:520px}.card h3{margin-top:35px}.offer-badge{display:inline-flex;align-self:flex-start;margin-top:18px;padding:6px 9px;border:1px solid #b9af9c;color:#745c35;font-size:.66rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}.steps{grid-template-columns:repeat(3,1fr)}.step{padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.09)}.card.wide{grid-column:1/-1;min-height:0;display:grid;grid-template-columns:auto 1.1fr 1fr;column-gap:clamp(28px,4vw,64px);align-items:start}.card.wide .num{margin:0;grid-row:1/span 4}.card.wide>.offer-badge{grid-column:2;grid-row:1;justify-self:start;margin-top:0}.card.wide>h3{grid-column:2;grid-row:2;margin-top:14px}.card.wide>p{grid-column:2;grid-row:3}.card.wide>ul{grid-column:3;grid-row:1/span 3;margin-top:0}.card.wide>.price{grid-column:3;grid-row:4;margin-top:6px}.card.wide>.textlink{grid-column:2;grid-row:4;justify-self:start;align-self:end;margin-bottom:6px}@media(max-width:1000px){.card.wide{display:flex;flex-direction:column}.card.wide>.textlink{align-self:flex-start}.card.wide .num{margin-bottom:35px}}@media(max-width:1000px){.cards,.steps{grid-template-columns:1fr 1fr}}@media(max-width:720px){.cards,.steps,.painpoints{grid-template-columns:1fr}}
 </style>
 <style>
 .tracking-consent{position:fixed;z-index:120;left:clamp(14px,3vw,36px);right:clamp(14px,3vw,36px);bottom:20px;display:none;max-width:780px;margin:auto;background:#071a18;color:#f9f6ef;border:1px solid #52665e;box-shadow:0 22px 70px rgba(0,0,0,.34);padding:22px}.tracking-consent.visible{display:block}.tracking-consent .tracking-title{font-weight:700;font-family:inherit;line-height:1.3;font-size:1.25rem;letter-spacing:-.02em;margin:0 0 8px}.tracking-consent p{font-size:.86rem;line-height:1.6;color:#c7d1cc;margin:0}.tracking-consent-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:17px}.tracking-consent .btn{padding:11px 15px}.tracking-settings{position:fixed;z-index:25;right:14px;bottom:14px;border:1px solid #8d9d96;background:#f9f6ef;color:#0b2421;padding:9px 12px;font-size:.7rem;font-weight:700;cursor:pointer;box-shadow:0 5px 20px rgba(0,0,0,.12)}
@@ -574,23 +574,6 @@ input,select,textarea{font-size:16px!important}button,.btn{min-height:44px}
 </article>
 <article class="card">
 <span class="num">D.</span>
-<span class="offer-badge">Option · le travail fait pour vous</span>
-<h3>HAPPI-EL Performance</h3>
-<p>HAPPI-EL mène chaque mois les actions d’amélioration à votre place, avec des objectifs écrits dès le départ. S’ajoute à n’importe quel abonnement HAPPI-EL OS.</p>
-<ul>
-<li>Objectifs chiffrés fixés ensemble au démarrage</li>
-<li>Actions menées chaque mois : relances, automatisations, parcours de vente</li>
-<li>Essais mesurés, résultats présentés et corrigés</li>
-<li>Incidents pris en charge et transfert de compétences</li>
-</ul>
-<div class="price">
-<strong>À partir de 300 000 FCFA / mois</strong>
-<span>Engagement 6 mois, en complément de l’abonnement HAPPI-EL OS. L’abonnement Signature vous donne l’attention d’un consultant ; Performance, le travail fait et mesuré.</span>
-</div>
-<a class="textlink" href="#contact" data-offer="HAPPI-EL Performance">Renforcer ma performance ↗</a>
-</article>
-<article class="card">
-<span class="num">E.</span>
 <span class="offer-badge">Étape 4 · accélérer l’acquisition</span>
 <h3>Sprint Marketing Stratégique</h3>
 <p>Savoir à qui vendre, quoi dire et à quel prix, puis suivre chaque demande WhatsApp dans le CRM jusqu’à la vente.</p>
@@ -605,6 +588,23 @@ input,select,textarea{font-size:16px!important}button,.btn{min-height:44px}
 <span>PME, 2 semaines. Grandes entreprises et groupes : sur devis, à partir de 1 500 000 FCFA HT. 50 % déduits de la mission ou de l’abonnement engagé sous 60 jours.</span>
 </div>
 <a class="textlink" href="/sprint-marketing-strategique-pme-cameroun">Découvrir le sprint ↗</a>
+</article>
+<article class="card wide">
+<span class="num">E.</span>
+<span class="offer-badge">Option · à chaque étape · le travail fait pour vous</span>
+<h3>HAPPI-EL Performance</h3>
+<p>HAPPI-EL mène chaque mois les actions d’amélioration à votre place, avec des objectifs écrits dès le départ. S’ajoute à n’importe quel abonnement HAPPI-EL OS.</p>
+<ul>
+<li>Objectifs chiffrés fixés ensemble au démarrage</li>
+<li>Actions menées chaque mois : relances, automatisations, parcours de vente</li>
+<li>Essais mesurés, résultats présentés et corrigés</li>
+<li>Incidents pris en charge et transfert de compétences</li>
+</ul>
+<div class="price">
+<strong>À partir de 300 000 FCFA / mois</strong>
+<span>Engagement 6 mois, en complément de l’abonnement HAPPI-EL OS. L’abonnement Signature vous donne l’attention d’un consultant ; Performance, le travail fait et mesuré.</span>
+</div>
+<a class="textlink" href="#contact" data-offer="HAPPI-EL Performance">Renforcer ma performance ↗</a>
 </article>
 </div>
 <div class="section-head" style="margin-top:64px;margin-bottom:0">
